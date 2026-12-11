@@ -511,7 +511,7 @@ export default function ChimneyRepairBellevuePage() {
                 {
                   title: "Regular Cleaning",
                   description: "Professional cleaning prevents creosote damage and monitors conditions",
-                  cost: "$219"
+                  cost: "$289"
                 },
                 {
                   title: "Chimney Cap",
